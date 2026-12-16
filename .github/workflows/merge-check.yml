@@ -3,7 +3,7 @@ name: Merge checks
 on:
   push:
     branches:
-      - main
+      - dexmaker
   pull_request:
     branches:
       - '*'

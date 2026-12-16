@@ -2,7 +2,7 @@ name: "Validate Gradle Wrapper"
 on:
   push:
     branches:
-      - main
+      - dexmaker
   pull_request:
     branches:
       - '*'
